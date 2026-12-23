@@ -77,6 +77,8 @@ Wanna make a contribution but don't know how? Check out the [how to contribute p
 
 - [Vultr Creator Program](https://docs.vultr.com/platform/vultr-creator-program)
 
+- [SearchApi Developer Ambassador Program](https://www.searchapi.io/ambassador-program)
+
 - [Draft.dev](https://github.com/draftdev/jobs)
 
 - [Draft.dev DevRel career](https://devrelcareers.com/)
