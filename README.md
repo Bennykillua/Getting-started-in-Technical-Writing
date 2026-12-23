@@ -132,6 +132,10 @@ Wanna make a contribution but don't know how? Check out the [how to contribute p
 
 To learn more about speaking, check out the [talk, conference, and speaking page](https://github.com/Bennykillua/Getting-started-in-Technical-Writing/blob/main/Learning%20Resources/Speak.md)
 
+## Similar repos?
+- [Developer Ambassador Programs](https://github.com/pransh15/developer-ambassador-programs)
+- [Awesome Builder Programs](https://github.com/doanbactam/awesome-builder-programs)
+
 ## Need to contact someone?
 
 You can reach out to me (Benny Ifeanyi) on [Twitter](https://twitter.com/Bennykillua)
